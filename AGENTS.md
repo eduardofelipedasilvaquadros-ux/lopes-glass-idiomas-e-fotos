@@ -69,3 +69,7 @@ Não inclua assinaturas de ferramentas nem co-autores automáticos.
 ## Idiomas
 
 O português está no HTML. O arquivo idiomas.js contém as versões em inglês e espanhol. Ao editar um texto em português, atualize a chave e as traduções correspondentes. O seletor fica no topo e salva a escolha no navegador.
+
+## Fotos dos equipamentos
+
+As imagens WebP ficam em media/. Cada legenda aponta para a página do fabricante. O enquadramento está em equipamentos.css.

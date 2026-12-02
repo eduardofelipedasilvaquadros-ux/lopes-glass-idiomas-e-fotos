@@ -1,0 +1,31 @@
+/* As margens e o ajuste contido preservam o equipamento inteiro. */
+.sub .photo.foto-equipamento {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 12px;
+  margin: 0;
+  padding: clamp(14px, 2.6vw, 30px);
+  background: #fff;
+  color: #12355c;
+}
+.sub .photo.foto-equipamento img {
+  position: static;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: 480px;
+  object-fit: contain;
+  object-position: center;
+}
+.foto-equipamento figcaption {
+  align-self: end;
+  max-width: 100%;
+  text-wrap: balance;
+  font-size: 12px;
+}
+.foto-equipamento figcaption a { color: inherit; text-underline-offset: 3px }
+@media (max-width: 800px) {
+  .sub .photo.foto-equipamento { min-height: 0; grid-template-rows: auto auto }
+  .sub .photo.foto-equipamento img { height: auto; max-height: 330px }
+  .foto-equipamento figcaption { max-width: calc(100% - 74px) }
+}
