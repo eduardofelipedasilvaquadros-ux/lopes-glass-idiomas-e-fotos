@@ -1,9 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
-  <rect x="8" y="8" width="144" height="144" rx="33" fill="#012e69"/>
-  <path fill="#02b2ee" d="M34 51l45-20a4 4 0 0 1 3 0l44 20-45 20a4 4 0 0 1-3 0z"/>
-  <path fill="#0298cb" d="M52 64l26 12a5 5 0 0 0 4 0l26-12v10c-6 6-17 9-28 9s-22-3-28-9z"/>
-  <path d="M122 54v19" stroke="#02b2ee" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="122" cy="76" r="4" fill="#02b2ee"/>
-  <path fill="#fff" d="M72 87h16v7c0 5 3 8 7 12 3 3 5 7 5 12v8a8 8 0 0 1-8 8H68a8 8 0 0 1-8-8v-8c0-5 2-9 5-12 4-4 7-7 7-12z"/>
-  <path d="M73 119l5 5 10-11" fill="none" stroke="#0298cb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <mask id="recorte-vidro" x="15" y="38" width="130" height="94" maskUnits="userSpaceOnUse">
+      <path fill="#fff" d="M15 38h130v94H15z"/>
+      <path d="M75 63v13l-9 10a13 13 0 0 0-3 8v15c0 3 3 6 6 6h22c3 0 6-3 6-6V94a13 13 0 0 0-3-8l-9-10V63z"/>
+    </mask>
+  </defs>
+  <g mask="url(#recorte-vidro)">
+    <path fill="#012e69" d="M18 54c24-5 43 0 62 15v62c-19-14-39-19-62-14z"/>
+    <path fill="#0298cb" d="M142 54c-24-5-43 0-62 15v62c19-14 39-19 62-14z"/>
+  </g>
+  <path fill="#012e69" d="M73 37h14a4 4 0 0 1 0 8H73a4 4 0 0 1 0-8z"/>
+  <path fill="#012e69" d="M75 49h10v14H75z"/>
+  <path fill="#02b2ee" d="M67 101c9 4 17-5 26-2v9c0 2-2 3-4 3H71c-2 0-4-1-4-3z"/>
 </svg>
