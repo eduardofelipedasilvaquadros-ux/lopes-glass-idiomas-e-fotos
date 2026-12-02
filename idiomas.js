@@ -276,16 +276,20 @@
     "Formación técnica y operativa"
   ],
   "A Universidade Vidreira é uma iniciativa de capacitação técnico-operacional voltada à realidade da inspeção na indústria vidreira. Os treinamentos conectam conhecimento, prática de linha e qualidade para apoiar decisões mais seguras no dia a dia.": [
-    "Universidade Vidreira offers technical and operational training tailored to inspection in the glass industry. Courses bring together knowledge, hands-on production line practice and quality control to support sound day-to-day decisions.",
-    "Universidade Vidreira es una iniciativa de formación técnica y operativa adaptada a la inspección en la industria del vidrio. Los cursos integran conocimientos, práctica en línea y control de calidad para tomar decisiones más seguras en el día a día."
+    "Glass Academy offers technical and operational training tailored to inspection in the glass industry. Courses bring together knowledge, hands-on production line practice and quality control to support sound day-to-day decisions.",
+    "La Academia del Vidrio es una iniciativa de formación técnica y operativa adaptada a la inspección en la industria del vidrio. Los cursos integran conocimientos, práctica en línea y control de calidad para tomar decisiones más seguras en el día a día."
   ],
   "Quero saber dos treinamentos": [
     "Ask about training",
     "Consultar sobre la formación"
   ],
+  "Universidade Vidreira": [
+    "Glass Academy",
+    "Academia del Vidrio"
+  ],
   "Logo da Universidade Vidreira": [
-    "Universidade Vidreira logo",
-    "Logotipo de Universidade Vidreira"
+    "Glass Academy logo",
+    "Logotipo de la Academia del Vidrio"
   ],
   "Conteúdos": [
     "Course content",
@@ -552,8 +556,8 @@
     "Contactar por WhatsApp"
   ],
   "/ Universidade Vidreira": [
-    "/ Universidade Vidreira",
-    "/ Universidade Vidreira"
+    "/ Glass Academy",
+    "/ Academia del Vidrio"
   ],
   "/ Consultoria em inspeção": [
     "/ Inspection consulting",
